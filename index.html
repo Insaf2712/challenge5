@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap");
+      body {
+        font-family: "Lexend", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-white min-h-screen flex items-center justify-center p-4">
+    <div class="w-100 max-w-[420px]">
+      <div class="bg-[#5c5cfc] p-6 shadow-2xl rounded-md">
+        <div
+          class="bg-[#cbd4c1] border-[1px] border-gray-500 py-2 px-4 text-center mb-6"
+        >
+          <h1 class="text-2xl font-medium text-black tracking-tight">
+            Currency converter
+          </h1>
+        </div>
+
+        <div
+          class="bg-[#f2f2f2] border-t-[6px] border-[#f48a61] p-8 shadow-md flex flex-col items-center"
+        >
+          <div class="w-full mb-6">
+            <label
+              for="amount"
+              class="block text-2xl font-medium text-center text-black mb-4"
+            >
+              Amount to convert :
+            </label>
+            <input
+              type="number"
+              id="amount"
+              placeholder=""
+              min="0"
+              class="w-full h-10 bg-white border-none rounded-md px-3 text-center text-xl focus:outline-none focus:ring-2 focus:ring-[#8fa4ed]"
+            />
+          </div>
+
+          <div class="flex justify-center gap-10 mb-8 w-full">
+            <div class="flex flex-col items-center gap-2">
+              <label class="text-xl font-medium text-black">From</label>
+              <select
+                id="from-currency"
+                class="bg-white border-[1px] border-gray-400 rounded-md px-2 py-1 text-xl focus:outline-none min-w-[80px]"
+              >
+                <option value="DZD">DZD</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+              </select>
+            </div>
+            <div class="flex flex-col items-center gap-2">
+              <label class="text-xl font-medium text-black">To</label>
+              <select
+                id="to-currency"
+                class="bg-white border-[1px] border-gray-400 rounded-md px-2 py-1 text-xl focus:outline-none min-w-[80px]"
+              >
+                <option value="DZD">DZD</option>
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="GBP">GBP</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4 w-full">
+            <button
+              id="convert-btn"
+              class="px-6 bg-[#8fa4ed] text-white rounded-md text-lg font-normal hover:opacity-90 transition-opacity"
+            >
+              Convert
+            </button>
+            <button
+              id="reset-btn"
+              class="px-6 bg-[#8fa4ed] text-white rounded-md text-lg font-normal hover:opacity-90 transition-opacity"
+            >
+              Reset
+            </button>
+          </div>
+
+          <div
+            id="result-area"
+            class="mt-6 text-center text-lg font-medium text-[#5c5cfc] min-h-[1.5em]"
+          ></div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
